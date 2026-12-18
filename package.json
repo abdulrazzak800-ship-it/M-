@@ -1,0 +1,56 @@
+{
+2 "name": "love-words-flower"
+,
+3 "version": "1.0.0"
+,
+4 "description": ""
+,
+5 "scripts": {
+6 "start": "npm install && vite -
+-open"
+,
+7 "dev": "vite"
+,
+8 "build": "vite build"
+,
+9 "build:single": "vite build -
+-mode single -
+-outDir dist-single"
+10 "preview": "vite preview"
+,
+11 "fonts": "python3 tools/build
+_
+fonts.py"
+12 },
+13 "keywords": [],
+14 "author": ""
+,
+15 "license": "ISC"
+,
+16 "dependencies": {
+17 "@react-three/drei": "^9.122.0"
+,
+18 "@react-three/fiber": "^8.18.0"
+,
+19 "@react-three/postprocessing": "^2.19.1"
+,
+20 "gsap": "^3.15.1"
+,
+21 "postprocessing": "^6.39.6"
+,
+22 "react": "^18.3.1"
+,
+23 "react-dom": "^18.3.1"
+,
+24 "three": "^0.169.0"
+25 },
+26 "devDependencies": {
+27 "@vitejs/plugin-react": "^4.7.0"
+,
+28 "vite": "^5.4.21"
+,
+29 "vite-plugin-singlefile": "^2.3.4"
+30 },
+31 "private": true,
+32 "type": "module"
+33 }
